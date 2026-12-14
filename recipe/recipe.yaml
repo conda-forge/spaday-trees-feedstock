@@ -1,6 +1,5 @@
 context:
-  version: "0.3.0"
-  python_min: "3.11"
+  version: "0.4.0"
 
 package:
   name: spaday-trees
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-trees/spaday_trees-${{ version }}.tar.gz
-  sha256: 779fa10b0bbd8a1595a4c22b74f60eba0fd244def29b1058b437fff4833e55b6
+  sha256: b17e4a81184562f124c85084e99b2dc8e58861f4cdc1b52198b87b21ba5a78e9
 
 build:
   number: 0
